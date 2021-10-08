@@ -25,18 +25,18 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
-## Question 3 (2 markS)
+## Question 3 (2 marks)
 
-Explain the difference between client-side code and server-side code.
+_Explain the difference between client-side code and server-side code._
 
 [INSERT ANSWER HERE]
 
 ## Question 4 (2 marks)
-What is the purpose of a database in a web application?
+_What is the purpose of a database in a web application?_
 
 [INSERT ANSWER HERE]
 
 ## Question 5 (4 marks)
-Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
+_Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)_
 
 [INSERT ANSWER HERE]
