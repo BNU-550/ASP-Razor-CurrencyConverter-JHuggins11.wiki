@@ -9,7 +9,8 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-[GitHub code link](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/tree/master/Razor-CurrencyConverter/Pages)     
+[GitHub code link 1](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Razor-CurrencyConverter/Pages/Index.cshtml)<br>
+[GitHub code link 2](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Razor-CurrencyConverter/Pages/Index.cshtml.cs)     
 
 ![Name and email filled in](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Screenshots/CO550%20Logbook%201%20Task%201%20-%20Screenshot%201.png)
 <br>
@@ -21,7 +22,10 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+INCOMPLETE<br>
+*[INSERT A LINK TO YOUR GITHUB CODE HERE]*<br>
+[GitHub code link 1](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Razor-CurrencyConverter/Pages/SimpleCurrencyConverter.cshtml)<br>
+[GitHub code link 2](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Razor-CurrencyConverter/Pages/SimpleCurrencyConverter.cshtml.cs)
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
@@ -29,14 +33,22 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 _Explain the difference between client-side code and server-side code._
 
-[INSERT ANSWER HERE]
+Client-side code is downloaded to the client's device and run by their web browser, whereas server-side code is run by the server. For client-side code, examples include HTML, CSS and JavaScript for formatting and data validation in forms. For server-side code, examples include ASP and PHP which can be used to make webpages dynamic, execute program code (e.g. C# and ASP.NET) and link to databases. 
 
 ## Question 4 (2 marks)
 _What is the purpose of a database in a web application?_
 
-[INSERT ANSWER HERE]
+Databases can store data sent by a web application, have data retrieved from them by web applications and can perform many functions such as querying to find specific records, sorting, filtering, create/amend/delete records and more. 
 
 ## Question 5 (4 marks)
 _Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)_
 
-[INSERT ANSWER HERE]
+Both ASP.NET Web Forms and ASP.NET Core Razor are frameworks, however Web Forms over time has been losing popularity to Razor due to factors such as its dependency on Windows, heavier emphasis on server-side scripting as opposed to client-side and the use of a ViewState in requests that sends data to the server, back to the client's web browser and the cycle repeats. Its dependency on Windows limited a web application's reach and ViewStates placed a big toll on performance as an excessive amount of data was being sent. [1] [2]
+
+ASP.NET Core Razor on the other hand is multi-platform (straightaway providing a bigger reach than Web Forms), modular so developers can select components based on what they need and can make the web application lighter as a result of not having excessive baggage forced on them, as well as it being easier to learn due to its cleaner syntax and much faster than Web Forms. [3] 
+
+For modern web development that emphasises on performance, ease-of-use and flexibility with what it can do and work with, Razor is the most appropriate choice over Web Forms. 
+
+[1] https://medium.com/young-coder/did-asp-net-web-forms-need-to-die-4b7bce958aaa<br>
+[2] https://stormpath.com/blog/dotnet-core-killed-web-forms<br>
+[3] https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms
