@@ -45,10 +45,11 @@ _Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET 
 
 Both ASP.NET Web Forms and ASP.NET Core Razor are frameworks, however Web Forms over time has been losing popularity to Razor due to factors such as its dependency on Windows, heavier emphasis on server-side scripting as opposed to client-side and the use of a ViewState in requests that sends data to the server, back to the client's web browser and the cycle repeats. Its dependency on Windows limited a web application's reach and ViewStates placed a big toll on performance as an excessive amount of data was being sent. [1] [2]
 
-ASP.NET Core Razor on the other hand is multi-platform (straightaway providing a bigger reach than Web Forms), modular so developers can select components based on what they need and can make the web application lighter as a result of not having excessive baggage forced on them, as well as it being easier to learn due to its cleaner syntax and much faster than Web Forms. [3] 
+ASP.NET Core Razor on the other hand is multi-platform (straightaway providing a bigger reach than Web Forms), modular so developers can select components based on what they need and can make the web application lighter as a result of not having excessive baggage forced on them, as well as it being easier to learn due to its cleaner syntax and much faster than Web Forms [3]. On top of this, ASP.NET Core is open-source, has significantly better support for the cloud, for example, Microsoft Azure, and allows developers to have tighter monitoring/control of the number of dependencies in their web applications. [4]
 
-For modern web development that emphasises on performance, ease-of-use and flexibility with what it can do and work with, Razor is the most appropriate choice over Web Forms. 
+For modern web development that emphasises on performance, ease-of-use and flexibility with what it can do and work with, Razor is the most appropriate choice over Web Forms, especially with modern development leaning more towards using the cloud. 
 
 [1] https://medium.com/young-coder/did-asp-net-web-forms-need-to-die-4b7bce958aaa<br>
 [2] https://stormpath.com/blog/dotnet-core-killed-web-forms<br>
-[3] https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms
+[3] https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms<br>
+[4] https://jelvix.com/blog/asp-net-vs-asp-net-core
