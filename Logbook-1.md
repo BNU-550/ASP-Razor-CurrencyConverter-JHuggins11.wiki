@@ -49,7 +49,8 @@ ASP.NET Core Razor on the other hand is multi-platform (straightaway providing a
 
 For modern web development that emphasises on performance, ease-of-use and flexibility with what it can do and work with, Razor is the most appropriate choice over Web Forms, especially with modern development leaning more towards using the cloud. 
 
-[1] MacDonald, M. (2020) _Did ASP.NET Web Forms Need to Die?_ Available at: https://medium.com/young-coder/did-asp-net-web-forms-need-to-die-4b7bce958aaa (Accessed: 9 October 2021)<br>
-[2] Team Stormpath. (2016) _Has ASP.NET Core Killed Web Forms?_ Available at: https://stormpath.com/blog/dotnet-core-killed-web-forms (Accessed: 9 October 2021)<br>
-[3] Brind, M. (2019) _Razor Pages: the Natural Successor to Web Forms_. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms (Accessed: 9 October 2021)<br>
-[4] Ilyukha, V. (2021) _What is the Difference between ASP.Net vs ASP.Net Core?_ Available at: https://jelvix.com/blog/asp-net-vs-asp-net-core (Accessed: 10 October 2021)
+References:
+- MacDonald, M. (2020) _Did ASP.NET Web Forms Need to Die?_ Available at: https://medium.com/young-coder/did-asp-net-web-forms-need-to-die-4b7bce958aaa (Accessed: 9 October 2021)<br>
+- Team Stormpath. (2016) _Has ASP.NET Core Killed Web Forms?_ Available at: https://stormpath.com/blog/dotnet-core-killed-web-forms (Accessed: 9 October 2021)<br>
+- Brind, M. (2019) _Razor Pages: the Natural Successor to Web Forms_. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms (Accessed: 9 October 2021)<br>
+- Ilyukha, V. (2021) _What is the Difference between ASP.Net vs ASP.Net Core?_ Available at: https://jelvix.com/blog/asp-net-vs-asp-net-core (Accessed: 10 October 2021)
