@@ -22,12 +22,13 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-INCOMPLETE<br>
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*<br>
 [GitHub code link 1](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Razor-CurrencyConverter/Pages/SimpleCurrencyConverter.cshtml)<br>
 [GitHub code link 2](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Razor-CurrencyConverter/Pages/SimpleCurrencyConverter.cshtml.cs)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![Initial screen for currency converter](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Screenshots/CO550%20Logbook%201%20Task%202%20-%20Screenshot%201.png)<br>
+![Empty source amount](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Screenshots/CO550%20Logbook%201%20Task%202%20-%20Screenshot%202.png)<br>
+![Negative input](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Screenshots/CO550%20Logbook%201%20Task%202%20-%20Screenshot%203.png)<br>
+![Successful conversion](https://github.com/BNU-550/ASP-Razor-CurrencyConverter-JHuggins11/blob/master/Screenshots/CO550%20Logbook%201%20Task%202%20-%20Screenshot%204.png)
 
 ## Question 3 (2 marks)
 
