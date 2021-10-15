@@ -1,5 +1,5 @@
 # CO550 ASP.NET Web Applications
-### Logbook 2 (Unit 2) by Jason Huggins
+### Logbook 2 by Jason Huggins
 
 ## Task 1 Razor Pages Movies (8 Marks)
 
