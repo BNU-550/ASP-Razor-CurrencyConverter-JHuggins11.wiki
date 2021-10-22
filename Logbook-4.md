@@ -8,7 +8,12 @@ _4. What is branching?_<br>
 _5. What is a pull request?_<br>
 _6. What is an issue?_<br>
 
-[INSERT ANSWER HERE]
+1. Git is a distributed version control system where code is stored in a repository that has the ability to track changes and make rollbacks to previous versions by keeping a version history, so if an issue turned up and developers need to revert back to a previous version, they can do so.
+2. Commit puts the changes to your code in the repository on your local machine, while push will send those changes to the remote repository. Pull will get any changes from the remote repository and update your local copy.
+3. Clone is used for taking a copy of a remote repository and storing it on your local machine.
+4. Branches isolate code from the main branch so other features can be worked on without affecting the final product, such as wanting to experiment on features without committing it to the final version.
+5. A pull request relates to branches where you can inform others about any changes you've made to the branch and also request feedback.
+6. Issues are used to keep track of bugs, improvements or general feedback to code to maintain organisation. 
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
