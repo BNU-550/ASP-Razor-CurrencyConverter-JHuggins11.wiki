@@ -17,17 +17,17 @@ _6. What is an issue?_<br>
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Code minification involves shortening program code while retaining the same functionality, leading to a more efficient program and code that is easier to read/maintain.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
-_Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?_
+_Why it is useful for building web interface layouts. How many columns is the Bootstrap grid system based on?_
 
-[INSERT ANSWER HERE]
+Bootstrap is a framework that provides a myriad of tools to improve the appearance and functionality of front-end web applications, such as changing the design of buttons of a website's front-end within its HTML code. Its grid system is based on 12 columns that makes it flexible for a range of different layout sizes. 
 
-## Question 4 (2 mark) – User Sign Up and Login
+## Question 4 (2 marks) – User Sign Up and Login
 _Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?_
 
-[INSERT ANSWER HERE]
+It would be very time-consuming to develop a new user registration and login system from scratch within ASP.NET when there is already a system in place within Visual Studio that can do that building process for you. 
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -37,7 +37,7 @@ _Explain why it would not be advantageous to build your own user registration an
 }
 ```
 
-[INSERT ANSWER HERE]
+"int" indicates the data type of the parameter named "id", so arguments that are passed through a method call to Details have to be integers.
 
 ## Question 6 (8 marks) – Demonstrate your understanding of MVC
 
@@ -46,4 +46,7 @@ _b) Where should your business logic predominantly reside? (Models, Views, or Co
 _c) Can you use C# code in your Views? (yes/no – and then explain)_<br>
 _d) Explain the MVVM design pattern used by Razor Pages._<br>
 
-[INSERT ANSWERS HERE]
+a) Models form the classes storing the application's data (most of the time in databases), as well as dealing with all business logic in C# code. Views are responsible for displaying the application's front-end UI and use HTML. Controllers form the classes dealing with requests from web browsers, displaying Views and getting data from the Models.
+b) Business logic should predominantly reside in Models.
+c) It is possible to use C# code in Views but they must be written with a @ symbol at the beginning to mark it as code, then that section should be highlighted.
+d) MVVM stands for Model-View-ViewModel and similarly to MVC, it has Models for containing the application's business logic and Views for the front-end UI. However, in the case of MVVM, it has a ViewModel rather than a Controller to give better organisation and functionality to the front-end UI.
