@@ -46,7 +46,7 @@ _b) Where should your business logic predominantly reside? (Models, Views, or Co
 _c) Can you use C# code in your Views? (yes/no – and then explain)_<br>
 _d) Explain the MVVM design pattern used by Razor Pages._<br>
 
-a) Models form the classes storing the application's data (most of the time in databases), as well as dealing with all business logic in C# code. Views are responsible for displaying the application's front-end UI and use HTML. Controllers form the classes dealing with requests from web browsers, displaying Views and getting data from the Models.
-b) Business logic should predominantly reside in Models.
-c) It is possible to use C# code in Views but they must be written with a @ symbol at the beginning to mark it as code, then that section should be highlighted.
-d) MVVM stands for Model-View-ViewModel and similarly to MVC, it has Models for containing the application's business logic and Views for the front-end UI. However, in the case of MVVM, it has a ViewModel rather than a Controller to give better organisation and functionality to the front-end UI.
+a) Models form the classes storing the application's data (most of the time in databases), as well as dealing with all business logic in C# code. Views are responsible for displaying the application's front-end UI and use HTML. Controllers form the classes dealing with requests from web browsers, displaying Views and getting data from the Models.<br>
+b) Business logic should predominantly reside in Models.<br>
+c) It is possible to use C# code in Views but they must be written with a @ symbol at the beginning to mark it as code, then that section should be highlighted.<br>
+d) MVVM stands for Model-View-ViewModel and similarly to MVC, it has Models for containing the application's business logic and Views for the front-end. UI. However, in the case of MVVM, it has a ViewModel rather than a Controller to give better organisation and functionality to the front-end UI.
