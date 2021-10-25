@@ -81,7 +81,7 @@ _Screenshot your code and working UI where appropriate_
 
 _Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?_
 
-[INSERT ANSWER HERE]
+Using the Entity Framework approach allows code to be automatically generated for you, such as adding database migrations and updating them to sync the C# code in the ASP.NET Core web app with the database tables, saving a ton of time as direct database querying would need it to be done manually every time.
 
 ## Question 6 (6 marks)
 
@@ -92,10 +92,13 @@ _- Code First_<br>
 
 _(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)_
 
-[INSERT ANSWER HERE]
+The above three concepts are the development approaches that can be taken with the Entity Framework. In Visual Studio:
+- Database First auto-generates a data model with classes and properties and relates these to database tables. This information is kept in an .edmx file as XML. 
+- Model First involves producing a model from scratch using Visual Studio's graphical designer tool, where the model and its relationships are stored in an .edxm file. Once ready, data definition language (DDL) statements will produce the database from that file. 
+- Code First is the most ideal when developing new applications, as the Entity Framework can still be used without needing the graphical designer nor .edxm file, instead taking the C# code containing classes and properties to generate the database and should there already be an existing database, the Entity Framework can use that to generate the classes and properties in code. 
 
 ## Question 7 (2 marks): 
 
 _Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?_
 
-[INSERT ANSWER HERE]
+We're using the Code First approach as we are writing the C# code containing the classes and its properties at the start, then using the Entity Framework through scaffolding in Visual Studio to generate the database from our code. This allows us to keep the database and code synced together through the use of data migrations, saving a lot of time and hassle.
