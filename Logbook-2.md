@@ -16,7 +16,7 @@ _4. Added your 3 favourite movies_<br>
 
 _Screenshot your code and working UI where appropriate_
 
-[GitHub code link](https://github.com/BNU-550/ASP-MVC-Movies-JHuggins11/tree/master/ASP-MVC-Movies)<br><br>
+[GitHub code link](https://github.com/BNU-550/ASP-MVC-Movies-JHuggins11)<br><br>
 ![Task 1 Screenshot 1](https://github.com/BNU-550/ASP-MVC-Movies-JHuggins11/blob/master/Screenshots/CO550%20Logbook%202%20Task%201%20Screenshot%201.png)<br>
 ![Task 1 Screenshot 2](https://github.com/BNU-550/ASP-MVC-Movies-JHuggins11/blob/master/Screenshots/CO550%20Logbook%202%20Task%201%20Screenshot%202.png)<br>
 ![Task 2 Screenshot 3](https://github.com/BNU-550/ASP-MVC-Movies-JHuggins11/blob/master/Screenshots/CO550%20Logbook%202%20Task%201%20Screenshot%203.png)
@@ -35,8 +35,9 @@ _4. Added your three favourite movies_<br>
 
 _Screenshot your code and working UI where appropriate_
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[GitHub code link](https://github.com/BNU-550/ASP-Razor-Movies-JHuggins11)<br><br>
+![Task 2 Screenshot 1](https://github.com/BNU-550/ASP-Razor-Movies-JHuggins11/blob/master/Screenshots/CO550%20Logbook%202%20Task%202%20Screenshot%201.png)<br>
+![Task 2 Screenshot 2](https://github.com/BNU-550/ASP-Razor-Movies-JHuggins11/blob/master/Screenshots/CO550%20Logbook%202%20Task%202%20Screenshot%202.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
