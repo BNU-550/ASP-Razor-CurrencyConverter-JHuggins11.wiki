@@ -1,5 +1,5 @@
 # CO550 ASP.NET Web Applications
-### Logbook 3 (Unit 2) by Jason Huggins
+### Logbook 3 by Jason Huggins
 ## Task 2 (2 marks) 
  
 _Research and explain what ASP.NET Scaffolding is and why it is useful_
