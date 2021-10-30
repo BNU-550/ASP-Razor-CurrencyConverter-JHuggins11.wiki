@@ -74,8 +74,8 @@ _Use test data where the first five student names are people you know._
 
 _Screenshot your code and working UI where appropriate_
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[GitHub code link](https://github.com/BNU-550/ASP-MVC-Contoso-JHuggins11)<br><br>
+![Task 4 Screenshot](https://github.com/BNU-550/ASP-MVC-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%202%20Task%204%20Screenshot%201.jpg)
 
 ## Question 5 (1 mark)
 
