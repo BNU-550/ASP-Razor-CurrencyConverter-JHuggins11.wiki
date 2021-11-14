@@ -37,7 +37,7 @@ It would be very time-consuming to develop a new user registration and login sys
 }
 ```
 
-"int" indicates the data type of the parameter named "id", so arguments that are passed through a method call to Details have to be integers.
+"int?" indicates the parameter data type is a nullable data type, meaning the value given for "id" can be null and this wouldn't be permitted if it was "int id" instead. 
 
 ## Question 6 (8 marks) – Demonstrate your understanding of MVC
 
