@@ -37,4 +37,11 @@ _-	Searching or filtering students_<br>
 _-	Paging the student results_<br>
 _-	Student statistics page_
 
-[INSERT LINK TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[GitHub code link](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11)<br><br>
+![Task 4 Sorting by Name](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%204%20Screenshot%201.png.jpg)
+<br>
+![Task 4 Sorting by Enrolment Date](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%204%20Screenshot%202.png.jpg)
+<br>
+![Task 4 Searching](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%204%20Screenshot%203.png.jpg)
+<br>
+![Task 4 Statistics](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%204%20Screenshot%204.png.jpg)
