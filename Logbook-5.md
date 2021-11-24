@@ -22,5 +22,16 @@ _-	Successfully create and apply a new database migration_<br>
 _-	Update existing entities and create all new entities specified in tutorial_<br>
 _-	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach_
 
+Migrations:<br>
+**Database successfully dropped**<br>
+![Point 1](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%203.png.jpg)<br><br>
+**Initial migration successfully created**<br>
+![Point 2-1](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%201.png.jpg)<br>
+![Point 2-2](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%202.png.jpg)<br><br>
+**Remove the EnsureCreated() option and show that the app still runs successfully**<br>
+![Point 3-1](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%204.png.jpg)<br>
+![Point 3-2](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%205.png%20-%20Copy.jpg)<br><br>
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+Complex data model:<br>
+**Demonstrate the addition of data annotations on the model**<br>
+[Screenshot here]
