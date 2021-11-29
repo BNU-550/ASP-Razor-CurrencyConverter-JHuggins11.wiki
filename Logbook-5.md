@@ -34,4 +34,14 @@ Migrations:<br>
 
 Complex data model:<br>
 **Demonstrate the addition of data annotations on the model**<br>
-[Screenshot here]
+![Point 4](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%206.jpg)<br><br>
+**Show that times are no longer visible on the Student listings for “Enrolment date”**<br>
+![Point 5](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%205.png%20-%20Copy.jpg)<br><br>
+**Show client-side validation working on the Create New Student page**<br>
+Can only enter 20 characters in the First Name and Last Name textboxes.<br>
+![Point 6](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%207.jpg)<br><br>
+**Update existing entities and create all new entities specified in tutorial / Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach / Successfully create and apply a new database migration**<br>
+![Point 7](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%208.jpg)<br>
+![Point 8-1](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%209.jpg)<br>
+![Point 8-2](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%2010.jpg)<br>
+![Point 9](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%2011.jpg)
