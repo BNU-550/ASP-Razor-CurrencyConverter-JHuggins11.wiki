@@ -15,6 +15,8 @@ _6. What is an issue?_<br>
 5. A pull request relates to branches where you can inform others about any changes you've made to the branch and also request feedback.
 6. Issues are used to keep track of bugs, improvements or general feedback to code to maintain organisation. 
 
+Reference: https://github.com/BNU-550/git-fundamentals-JHuggins11/blob/main/README.md [Accessed: 29 November 2021]
+
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
 Code minification involves shortening program code while retaining the same functionality, leading to a more efficient program and code that is easier to read/maintain.
@@ -50,3 +52,7 @@ a) Models form the classes storing the application's data (most of the time in d
 b) Business logic should predominantly reside in Models.<br>
 c) It is possible to use C# code in Views but they must be written with a @ symbol at the beginning to mark it as code, then that section should be highlighted.<br>
 d) MVVM stands for Model-View-ViewModel and similarly to MVC, it has Models for containing the application's business logic and Views for the front-end. UI. However, in the case of MVVM, it has a ViewModel rather than a Controller to give better organisation and functionality to the front-end UI.
+
+References: 
+* https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions-1/overview/understanding-models-views-and-controllers-cs [Accessed: 29 November 2021]
+* https://scottlilly.com/c-design-patterns-mvvm-model-view-viewmodel/ [Accessed: 29 November 2021]
