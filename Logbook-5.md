@@ -22,6 +22,8 @@ _-	Successfully create and apply a new database migration_<br>
 _-	Update existing entities and create all new entities specified in tutorial_<br>
 _-	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach_
 
+[Link to GitHub repo (Razor Contoso)](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11)
+
 Migrations:<br>
 **Database successfully dropped**<br>
 ![Point 1](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%205%20Screenshot%203.png.jpg)<br><br>
