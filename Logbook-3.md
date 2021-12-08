@@ -1,6 +1,6 @@
 # CO550 ASP.NET Web Applications
 ### Logbook 3 by Jason Huggins
-## Task 2 (2 marks) 
+## Task 1 (4 marks) – Scaffolding
  
 _Research and explain what ASP.NET Scaffolding is and why it is useful_
 
@@ -8,23 +8,23 @@ ASP.NET Scaffolding is a framework within Visual Studio that allows code to be a
 
 Reference: https://www.dotnettricks.com/learn/mvc/understanding-aspnet-mvc-scaffolding [Accessed: 5 November 2021]
 
-## Task 3 (20 marks) – Create, Read, Update and Delete
+## Task 2 (8 marks) – Showing Related Data
 
-_Complete all the steps outlined on the ASP.NET Contoso tutorial page above: (you can choose MVC or Razor Pages)_
+_[Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-5.0#overposting)_<br>
+_[Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0)_
 
-_Provide evidence for the following in the form of screenshots:_
-
-_-	Customised details page/view_<br>
-_-	Update Create page/view_<br>
-_-	Update Edit page/view_<br>
-_-	Update Delete page/view_
+_Modify the Student Details page so that it shows the student details together with their enrolled course details on the one page/view_
 
 [GitHub code link](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11)<br><br>
-![Task 3 List](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%203%20Screenshot%202.png.jpg)<br>
 ![Task 3 Details](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%203%20Screenshot%203.png.jpg)<br>
-![Task 3 Edit](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%203%20Screenshot%204.png.jpg)<br>
-![Task 3 Create](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%203%20Screenshot%205.png.jpg)<br>
-![Task 3 Delete](https://github.com/BNU-550/ASP-Razor-Contoso-JHuggins11/blob/master/Screenshots/CO550%20Logbook%203%20Task%203%20Screenshot%206.png.jpg)
+
+## Task 3 (4 marks) – Over posting
+
+_Explain what over posting is and how to protect against it._
+
+Over posting or mass assignment is a type of attack targeting ASP.NET Core web applications where a malicious user exploits the model binding of MVC by manipulating HTML code (e.g. of a form) or certain tools to grant themselves administrator access. Some ways to protect against it is using data annotations to enforce data validation in models, "BindAttribute" on the page's IActionResult method to make a whitelist of properties bound from incoming requests and/or having a base class which the other models inherit from.
+
+Reference: https://andrewlock.net/preventing-mass-assignment-or-over-posting-in-asp-net-core/ [Accessed: 8 December 2021]
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
